@@ -1,0 +1,1 @@
+enum CacheHelperKey { theme, locale }
